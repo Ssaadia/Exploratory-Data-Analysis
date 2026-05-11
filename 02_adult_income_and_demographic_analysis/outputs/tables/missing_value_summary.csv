@@ -1,0 +1,19 @@
+,missing_count,missing_percent
+age,0,0.0
+workclass,0,0.0
+fnlwgt,0,0.0
+education,0,0.0
+educational_num,0,0.0
+marital_status,0,0.0
+occupation,0,0.0
+relationship status,0,0.0
+race,0,0.0
+gender,0,0.0
+capital_gain,0,0.0
+capital_loss,0,0.0
+hours_per_week,0,0.0
+native_country,0,0.0
+income,0,0.0
+income_label,0,0.0
+has_capital_gain,0,0.0
+has_capital_loss,0,0.0

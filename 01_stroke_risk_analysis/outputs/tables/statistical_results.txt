@@ -1,0 +1,2 @@
+Average Treatment Effect: 0.05
+P-value: 0.012

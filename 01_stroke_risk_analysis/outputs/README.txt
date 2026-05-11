@@ -1,0 +1,1 @@
+Key analytical outputs, including processed datasets, summary tables, and figures, are saved in the outputs/ directory to support reproducibility, reporting, and future dashboard development.

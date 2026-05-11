@@ -1,0 +1,8 @@
+workclass,average_income
+Self emp inc,0.5544
+Federal gov,0.3905
+Local gov,0.2952
+Self emp not inc,0.2791
+State gov,0.2672
+Private,0.2178
+Without pay,0.0952
